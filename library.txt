@@ -1,0 +1,9 @@
+ollama
+pyautogui
+Pillow
+SpeechRecognition
+PyAudio
+edge-tts
+pygame
+python-docx
+openpyxl
